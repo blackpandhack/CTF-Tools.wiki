@@ -1,1 +1,2 @@
  - https://github.com/apsdehal/awesome-ctf
+ - http://faculty.cs.nku.edu/~waldenj/ctf/tools.html
