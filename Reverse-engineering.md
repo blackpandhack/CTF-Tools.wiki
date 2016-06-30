@@ -15,3 +15,4 @@
 
 ## Library
  - [Frida](http://www.frida.re/)
+ - [R2Pipe](https://github.com/radare/radare2/wiki/R2PipeAPI)
