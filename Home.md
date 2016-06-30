@@ -15,6 +15,5 @@ Outils pour CTF
  - https://0xabe.io/ctf/exploit/2016/04/03/Nuit-du-Hack-pwn-Secure-File-Reader.html
  - https://wiremask.eu/writeups/nuit-du-kack-quals-2016-secure-file-reader
  - http://vulnerablespace.blogspot.fr/2016/04/ctf-writeup-nuit-du-hack-ctf-quals-2016.html
- - http://blog.security-x.fr/2013/03/18/analyse-dun-ransomware-avec-volatility
 
 
