@@ -1,2 +1,1 @@
-CTF
-===
+ - https://github.com/apsdehal/awesome-ctf
