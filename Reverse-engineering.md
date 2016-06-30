@@ -10,3 +10,6 @@
 
 ### Packer
  - [UPX](http://upx.sourceforge.net/)
+
+## Library
+ - [Frida](http://www.frida.re/)
