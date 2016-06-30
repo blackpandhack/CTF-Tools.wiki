@@ -11,4 +11,4 @@
   - Volatility est un Framework contenant de multiples outils visant à aider dans la manipulation de données contenues dans un dump mémoire (RAM). A ce jour, l’outil permet d’extraire les données suivantes : Processus en cours d’exécution, connexion ouvertes, DLLs chargées par les processus, fichier ouverts par les processus, exécutables, données de la base de registre…
   - http://www.lestutosdenico.com/tutos-de-nico/forensique-analyse-memoire-volatility
 
- 
+- http://blog.security-x.fr/2013/03/18/analyse-dun-ransomware-avec-volatility
