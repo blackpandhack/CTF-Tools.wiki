@@ -1,7 +1,7 @@
 **Home**
 ==========
 
-Wiki regroupant les outils utiles pour les CTF.
+Wiki regroupant tout ce qui peut aider pour les CTF (outils, liens, Writeup...)
 
 **Categories**
 ==========
