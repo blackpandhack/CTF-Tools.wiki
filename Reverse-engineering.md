@@ -1,4 +1,6 @@
 ## Tools
+### Analyser
+ - [elfparser](https://github.com/jacob-baines/elfparser)
 ### Decompiler
  - [Radare2](http://radare.org/r/): [docs](https://radare.gitbooks.io/radare2book/content/)
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
