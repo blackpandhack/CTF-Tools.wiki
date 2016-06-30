@@ -27,20 +27,6 @@ Outils pour CTF
  - http://faculty.cs.nku.edu/~waldenj/ctf/tools.html
 
 ### THEME: FORENSIC
-1. **Decompilers Online**
- - Ce site permet de décompiler en ligne des fichiers APK (Application Android) ainsi que des fichiers java.
- - http://www.javadecompilers.com
-2. **IDEONE**
- - IDE en ligne permettant de compiler un grand nombre de langages de programmation (C, Java, C++, PHP…).
- - https://ideone.com
-3. **Malwr**
- - Il s'agit d'un système d'analyse fonctionnant en mode Sandbox et capable de tracer les appels aux API et fonctions Windows, de connaitre et conserver les fichiers créés ou supprimés par le malware, d'enregistrer les états de la mémoire (dump) lors de l'infection, de choper les trames réseaux générées par la machine (domaines contactés, IP..etc.), et même de faire des captures-écrans durant l'exécution du malware.
-  - https://malwr.com
-4. **Volatility**
-  - Volatility est un Framework contenant de multiples outils visant à aider dans la manipulation de données contenues dans un dump mémoire (RAM). A ce jour, l’outil permet d’extraire les données suivantes : Processus en cours d’exécution, connexion ouvertes, DLLs chargées par les processus, fichier ouverts par les processus, exécutables, données de la base de registre…
-  - http://www.lestutosdenico.com/tutos-de-nico/forensique-analyse-memoire-volatility
-
- 
 
 ### THEME : BRUTE FORCE
 1. **John The Ripper**
