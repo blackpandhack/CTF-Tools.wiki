@@ -17,5 +17,4 @@ Outils pour CTF
  - http://vulnerablespace.blogspot.fr/2016/04/ctf-writeup-nuit-du-hack-ctf-quals-2016.html
  - http://blog.security-x.fr/2013/03/18/analyse-dun-ransomware-avec-volatility
 
-### Tools and Resources to Prepare for a Hacker CTF Competition or Challenge :
- - http://resources.infosecinstitute.com/tools-of-trade-and-resources-to-prepare-in-a-hacker-ctf-competition-or-challenge
+
