@@ -20,11 +20,6 @@ Outils pour CTF
 ### Tools and Resources to Prepare for a Hacker CTF Competition or Challenge :
  - http://resources.infosecinstitute.com/tools-of-trade-and-resources-to-prepare-in-a-hacker-ctf-competition-or-challenge
 
-### A curated list of CTF frameworks, libraries, resources and softwares :
- - https://github.com/apsdehal/awesome-ctf
-
-### Capture the Flag: Security Tools and Sites :
- - http://faculty.cs.nku.edu/~waldenj/ctf/tools.html
 
 ### THEME: FORENSIC
 
