@@ -5,7 +5,7 @@ Wiki regroupant tout ce qui peut aider pour les CTF (outils, liens, Writeup...)
 
 **Categories**
 ==========
-* [CTF](https://github.com/sysdream/WriteUps)
+
 * [Bruteforce](https://github.com/blackpandhack/CTF-Tools/wiki/Bruteforce)
 * [Crypto](https://github.com/blackpandhack/CTF-Tools/wiki/Crypto)
 * [CTF](https://github.com/blackpandhack/CTF-Tools/wiki/CTF)
