@@ -17,3 +17,4 @@
  - [Frida](http://www.frida.re/)
  - [R2Pipe](https://github.com/radare/radare2/wiki/R2PipeAPI)
  - [Triton](http://triton.quarkslab.com/)
+ - [Angr](https://github.com/angr)
