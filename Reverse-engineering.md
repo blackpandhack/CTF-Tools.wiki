@@ -7,10 +7,13 @@
  - $> strings
  - $> objdump
 
-### Decompiler
+### Disassembler
  - [Radare2](http://radare.org/r/): [docs](https://radare.gitbooks.io/radare2book/content/)
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
  - [Hopper](http://www.hopperapp.com/)
+
+### Decompiler
+ - [Retargetable](https://retdec.com/decompilation/)
 
 ### Emulator
  - [Unicorn](http://www.unicorn-engine.org/)
