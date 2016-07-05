@@ -12,6 +12,7 @@
  - [Bokken](http://www.bokken.re/)
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
  - [Hopper](http://www.hopperapp.com/)
+ - [Edb](https://github.com/eteran/edb-debugger)
 
 ### Decompiler
  - [Retargetable](https://retdec.com/decompilation/)
