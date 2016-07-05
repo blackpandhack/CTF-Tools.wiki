@@ -45,3 +45,5 @@
  - [Triton](http://triton.quarkslab.com/)
  - [Angr](https://github.com/angr)
  - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
+ - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
+ - [Bokken](http://www.bokken.re/)
