@@ -14,6 +14,7 @@
 
 ### Decompiler
  - [Retargetable](https://retdec.com/decompilation/)
+ - [Hopper](http://www.hopperapp.com/)
 
 ### Emulator
  - [Unicorn](http://www.unicorn-engine.org/)
