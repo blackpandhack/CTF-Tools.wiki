@@ -17,6 +17,9 @@
  - [Bochs](http://bochs.sourceforge.net/)
  - [Qemu](http://wiki.qemu.org/Main_Page)
 
+### JS Tools
+ - [JSdetox](http://www.relentless-coding.com/projects/jsdetox/)
+
 ### Packer
  - [UPX](http://upx.sourceforge.net/)
 
