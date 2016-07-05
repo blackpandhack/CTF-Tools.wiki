@@ -18,6 +18,7 @@
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
  - [Hopper](http://www.hopperapp.com/)
  - [Edb](https://github.com/eteran/edb-debugger)
+ - [GDB](https://www.gnu.org/software/gdb/)
 
 ### Static Analysis
  - [Angr](https://github.com/angr)
