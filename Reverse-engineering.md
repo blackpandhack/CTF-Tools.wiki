@@ -8,7 +8,11 @@
  - [Radare2](http://radare.org/r/): [docs](https://radare.gitbooks.io/radare2book/content/)
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
  - [Hopper](http://www.hopperapp.com/)
+
+### Emulator
  - [Unicorn](http://www.unicorn-engine.org/)
+ - [Bochs](http://bochs.sourceforge.net/)
+ - [Qemu](http://wiki.qemu.org/Main_Page)
 
 ### Packer
  - [UPX](http://upx.sourceforge.net/)
