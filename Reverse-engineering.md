@@ -30,6 +30,9 @@
 ### PDF
  - [Adobe Acrobat Pro](https://acrobat.adobe.com/fr/fr/acrobat/acrobat-pro.html)
 
+### Firmware
+ - [binwalk](http://binwalk.org/)
+
 ### Packer
  - [UPX](http://upx.sourceforge.net/)
 
