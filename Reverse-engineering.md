@@ -9,14 +9,22 @@
  - $> strace
  - $> ltrace
 
-### Disassembler
+### Debugger
  - [Radare2](http://radare.org/r/): [docs](https://radare.gitbooks.io/radare2book/content/)
  - [Bokken](http://www.bokken.re/)
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
  - [Hopper](http://www.hopperapp.com/)
  - [Edb](https://github.com/eteran/edb-debugger)
+
+### Static Analysis
+ - [Angr](https://github.com/angr)
+ - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
  - [Udis86](http://udis86.sourceforge.net/)
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
+
+### Dynamic Analysis
+ - [Triton](http://triton.quarkslab.com/)
+ - [Frida](http://www.frida.re/)
 
 ### Decompiler
  - [Retargetable](https://retdec.com/decompilation/)
@@ -44,10 +52,4 @@
  - [UPX](http://upx.sourceforge.net/)
 
 ## Library
- - [Frida](http://www.frida.re/)
  - [R2Pipe](https://github.com/radare/radare2/wiki/R2PipeAPI)
-
-## Static analysis
- - [Triton](http://triton.quarkslab.com/)
- - [Angr](https://github.com/angr)
- - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
