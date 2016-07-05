@@ -15,6 +15,7 @@
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
  - [Hopper](http://www.hopperapp.com/)
  - [Edb](https://github.com/eteran/edb-debugger)
+ - [Udis86](http://udis86.sourceforge.net/)
 
 ### Decompiler
  - [Retargetable](https://retdec.com/decompilation/)
