@@ -1,5 +1,6 @@
 ### CheatSheet
- - [Hardware cheatsheet](https://docs.google.com/spreadsheets/d/1jmQ8grPeHqBK103UGnWciWAGnAnJu-kW_LMiSpweLFc/edit?usp=sharing)
+ - [Hardware](https://docs.google.com/spreadsheets/d/1jmQ8grPeHqBK103UGnWciWAGnAnJu-kW_LMiSpweLFc/edit?usp=sharing)
+ - [Radare2](https://github.com/pwntester/cheatsheets/blob/master/radare2.md)
 
 ### Analyser
  - [elfparser](https://github.com/jacob-baines/elfparser)
