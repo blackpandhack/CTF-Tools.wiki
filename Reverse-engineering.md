@@ -2,6 +2,7 @@
  - [Hardware](https://docs.google.com/spreadsheets/d/1jmQ8grPeHqBK103UGnWciWAGnAnJu-kW_LMiSpweLFc/edit?usp=sharing)
  - [Radare2](https://github.com/pwntester/cheatsheets/blob/master/radare2.md)
  - [GDB](http://darkdust.net/files/GDB%20Cheat%20Sheet.pdf)
+ - [Linux syscall reference](http://syscalls.kernelgrok.com/)
 
 ### Analyser
  - [elfparser](https://github.com/jacob-baines/elfparser)
