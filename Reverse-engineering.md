@@ -6,6 +6,8 @@
  - $> file
  - $> strings
  - $> objdump
+ - $> strace
+ - $> ltrace
 
 ### Disassembler
  - [Radare2](http://radare.org/r/): [docs](https://radare.gitbooks.io/radare2book/content/)
