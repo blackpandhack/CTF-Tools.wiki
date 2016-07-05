@@ -17,8 +17,14 @@
  - [Bochs](http://bochs.sourceforge.net/)
  - [Qemu](http://wiki.qemu.org/Main_Page)
 
-### JS Tools
- - [JSdetox](http://www.relentless-coding.com/projects/jsdetox/)
+### JS
+- [JSdetox](http://www.relentless-coding.com/projects/jsdetox/)
+
+### Flash
+ - [SWF decompiler](http://www.sothink.com/product/flashdecompiler/)
+
+### PDF
+ - [Adobe Acrobat Pro](https://acrobat.adobe.com/fr/fr/acrobat/acrobat-pro.html)
 
 ### Packer
  - [UPX](http://upx.sourceforge.net/)
