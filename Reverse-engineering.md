@@ -54,6 +54,7 @@
 
 ### Packer
  - [UPX](http://upx.sourceforge.net/)
+ - [Packer list](https://hackerlists.com/deobfuscation-tools/)
 
 ## Library
  - [R2Pipe](https://github.com/radare/radare2/wiki/R2PipeAPI)
