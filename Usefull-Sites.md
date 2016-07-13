@@ -1,1 +1,2 @@
  - [Kitsploit](http://www.kitploit.com/)
+ - [Awesome Fuzzer](https://github.com/secfigo/Awesome-Fuzzing)
