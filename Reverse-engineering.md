@@ -25,6 +25,8 @@
  - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
  - [Udis86](http://udis86.sourceforge.net/)
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
+ - [Ilspy](https://github.com/icsharpcode/ILSpy)
+ - [NTcore](http://www.ntcore.com/exsuite.php)
 
 ### Dynamic Analysis
  - [Triton](http://triton.quarkslab.com/)
