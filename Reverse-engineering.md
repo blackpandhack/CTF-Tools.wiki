@@ -29,6 +29,7 @@
 ### Dynamic Analysis
  - [Triton](http://triton.quarkslab.com/)
  - [Frida](http://www.frida.re/)
+ - [PINCE] (https://github.com/korcankaraokcu/PINCE)
 
 ### Decompiler
  - [Retargetable](https://retdec.com/decompilation/)
