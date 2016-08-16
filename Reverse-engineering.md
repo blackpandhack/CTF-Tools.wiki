@@ -21,7 +21,7 @@
  - [GDB](https://www.gnu.org/software/gdb/)
 
 ### Static Analysis
- - [Angr](https://github.com/angr)& [Angr Management](https://github.com/angr/angr-management)
+ - [Angr](https://github.com/angr) & [Angr Management](https://github.com/angr/angr-management)
  - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
  - [Udis86](http://udis86.sourceforge.net/)
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
