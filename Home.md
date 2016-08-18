@@ -3,7 +3,7 @@
 
 Wiki regroupant tout ce qui peut aider pour les CTF (outils, liens, Writeup...)
 
-** Site d'outils de hacking **
+**Site d'outils de hacking**
 ==============================
 * [Kitploit](http://www.kitploit.com/)
 
