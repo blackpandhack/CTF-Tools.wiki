@@ -24,7 +24,6 @@
  - [Edb](https://github.com/eteran/edb-debugger)
  - [GDB](https://www.gnu.org/software/gdb/)
  - [PwnDBG](https://github.com/pwndbg/pwndbg)
- - [Qira](https://github.com/BinaryAnalysisPlatform/qira)
 
 ### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
@@ -46,6 +45,7 @@
  - [Unicorn](http://www.unicorn-engine.org/)
  - [Bochs](http://bochs.sourceforge.net/)
  - [Qemu](http://wiki.qemu.org/Main_Page)
+ - [Qira](https://github.com/BinaryAnalysisPlatform/qira)
 
 ### Pe
  - [NTcore](http://www.ntcore.com/exsuite.php)
