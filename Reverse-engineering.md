@@ -23,6 +23,7 @@
  - [Hopper](http://www.hopperapp.com/)
  - [Edb](https://github.com/eteran/edb-debugger)
  - [GDB](https://www.gnu.org/software/gdb/)
+ - [PwnDBG](https://github.com/pwndbg/pwndbg)
 
 ### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
