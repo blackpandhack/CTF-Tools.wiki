@@ -29,8 +29,7 @@
  - [Angr](https://github.com/angr) & [Angr Management](https://github.com/angr/angr-management)
  - [Triton](http://triton.quarkslab.com/)
 
-## Code Injection
- - [NTcore](http://www.ntcore.com/exsuite.php)
+### Code Injection
  - [Frida](http://www.frida.re/)
  - [PINCE] (https://github.com/korcankaraokcu/PINCE)
 
@@ -44,6 +43,9 @@
  - [Unicorn](http://www.unicorn-engine.org/)
  - [Bochs](http://bochs.sourceforge.net/)
  - [Qemu](http://wiki.qemu.org/Main_Page)
+
+### Pe
+ - [NTcore](http://www.ntcore.com/exsuite.php)
 
 ### JS
 - [JSdetox](http://www.relentless-coding.com/projects/jsdetox/)
