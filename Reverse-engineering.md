@@ -23,20 +23,20 @@
  - [Edb](https://github.com/eteran/edb-debugger)
  - [GDB](https://www.gnu.org/software/gdb/)
 
-### Static Analysis
- - [Angr](https://github.com/angr) & [Angr Management](https://github.com/angr/angr-management)
- - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
- - [Udis86](http://udis86.sourceforge.net/)
+### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
- - [Ilspy](https://github.com/icsharpcode/ILSpy)
- - [NTcore](http://www.ntcore.com/exsuite.php)
-
-### Dynamic Analysis
+ - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
+ - [Angr](https://github.com/angr) & [Angr Management](https://github.com/angr/angr-management)
  - [Triton](http://triton.quarkslab.com/)
+
+## Code Injection
+ - [NTcore](http://www.ntcore.com/exsuite.php)
  - [Frida](http://www.frida.re/)
  - [PINCE] (https://github.com/korcankaraokcu/PINCE)
 
 ### Decompiler
+ - [Ilspy](https://github.com/icsharpcode/ILSpy)
+ - [Udis86](http://udis86.sourceforge.net/)
  - [Retargetable](https://retdec.com/decompilation/)
  - [Hopper](http://www.hopperapp.com/)
 
