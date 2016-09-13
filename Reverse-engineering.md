@@ -60,6 +60,9 @@
  - [Adobe Acrobat Pro](https://acrobat.adobe.com/fr/fr/acrobat/acrobat-pro.html)
  - [Origami](http://esec-lab.sogeti.com/pages/origami.html)
 
+### Android
+ - [ApkTools](https://ibotpeaches.github.io/Apktool/)
+
 ### Firmware
  - [binwalk](http://binwalk.org/)
 
