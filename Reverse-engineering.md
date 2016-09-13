@@ -24,6 +24,7 @@
  - [Edb](https://github.com/eteran/edb-debugger)
  - [GDB](https://www.gnu.org/software/gdb/)
  - [PwnDBG](https://github.com/pwndbg/pwndbg)
+ - [Qira](https://github.com/BinaryAnalysisPlatform/qira)
 
 ### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
