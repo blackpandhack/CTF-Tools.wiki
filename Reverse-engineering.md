@@ -66,9 +66,9 @@
 ### Firmware
  - [binwalk](http://binwalk.org/)
 
-### Packer
+### Packer/Unpacker
  - [UPX](http://upx.sourceforge.net/)
- - [Packer list](https://hackerlists.com/deobfuscation-tools/)
+ - [UnPacker list](https://hackerlists.com/deobfuscation-tools/)
 
 ## Library
  - [R2Pipe](https://github.com/radare/radare2/wiki/R2PipeAPI)
