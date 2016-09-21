@@ -50,6 +50,9 @@
 ### Pe
  - [NTcore](http://www.ntcore.com/exsuite.php)
 
+### Mac
+ - [class-dump](http://stevenygard.com/projects/class-dump/)
+
 ### JS
 - [JSdetox](http://www.relentless-coding.com/projects/jsdetox/)
 
