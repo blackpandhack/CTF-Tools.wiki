@@ -1,6 +1,8 @@
 ### Links
  - [A reverse wiki](http://wiki.yobi.be/wiki/Reverse-Engineering)
  - [EpicTreasureVM](https://github.com/Antonin-Deniau/EpicTreasure)
+ - [Katai Web IDE](https://kt.pe/kaitai_struct_webide/)
+ - [CyberChef](https://gchq.github.io/CyberChef/)
 
 ### CheatSheet
  - [Hardware](https://docs.google.com/spreadsheets/d/1jmQ8grPeHqBK103UGnWciWAGnAnJu-kW_LMiSpweLFc/edit?usp=sharing)
