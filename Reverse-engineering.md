@@ -1,11 +1,16 @@
 ### Links
  - [A reverse wiki](http://wiki.yobi.be/wiki/Reverse-Engineering)
  - [EpicTreasureVM](https://github.com/Antonin-Deniau/EpicTreasure)
+
+### Binary visualiser
  - [Katai Web IDE](https://kt.pe/kaitai_struct_webide/)
  - [CyberChef](https://gchq.github.io/CyberChef/)
  - [BinVis](http://binvis.io)
  - [Veles](https://codisec.com/veles/)
+
+### Fuzzer
  - [radamsa](https://github.com/aoh/radamsa)
+ - [afl](http://lcamtuf.coredump.cx/afl/)
 
 ### CheatSheet
  - [Hardware](https://docs.google.com/spreadsheets/d/1jmQ8grPeHqBK103UGnWciWAGnAnJu-kW_LMiSpweLFc/edit?usp=sharing)
