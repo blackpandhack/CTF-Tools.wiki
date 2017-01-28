@@ -57,6 +57,10 @@
  - [Qemu](http://wiki.qemu.org/Main_Page)
  - [Qira](https://github.com/BinaryAnalysisPlatform/qira)
 
+### Elf
+ - [Core2Elf](https://bitbucket.org/renorobert/core2elf)
+ - [Skpd](https://github.com/whatsbcn/skpd)
+
 ### Pe
  - [NTcore](http://www.ntcore.com/exsuite.php)
 
