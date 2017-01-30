@@ -64,6 +64,9 @@
 ### Pe
  - [NTcore](http://www.ntcore.com/exsuite.php)
 
+### C#
+  - [ilspy](http://ilspy.net/)
+
 ### Mac
  - [class-dump](http://stevenygard.com/projects/class-dump/)
 
