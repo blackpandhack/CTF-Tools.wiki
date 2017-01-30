@@ -26,7 +26,7 @@
  - $> strace
  - $> ltrace
 
-### Debugger
+### Debugger / disassembler
  - [Radare2](http://radare.org/r/): [docs](https://radare.gitbooks.io/radare2book/content/)
  - [Bokken](http://www.bokken.re/)
  - [IDA PRO](https://www.hex-rays.com/products/decompiler/)
@@ -35,6 +35,7 @@
  - [GDB](https://www.gnu.org/software/gdb/)
  - [PwnDBG](https://github.com/pwndbg/pwndbg)
  - [PEDA](https://github.com/longld/peda)
+ - [Binaryninja](https://binary.ninja/)
 
 ### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
@@ -51,7 +52,6 @@
  - [Udis86](http://udis86.sourceforge.net/)
  - [Retargetable](https://retdec.com/decompilation/)
  - [Hopper](http://www.hopperapp.com/)
- - [Binaryninja](https://binary.ninja/)
 
 ### Emulator
  - [Unicorn](http://www.unicorn-engine.org/)
