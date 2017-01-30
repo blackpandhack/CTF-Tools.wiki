@@ -34,6 +34,7 @@
  - [Edb](https://github.com/eteran/edb-debugger)
  - [GDB](https://www.gnu.org/software/gdb/)
  - [PwnDBG](https://github.com/pwndbg/pwndbg)
+ - [PEDA](https://github.com/longld/peda)
 
 ### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
