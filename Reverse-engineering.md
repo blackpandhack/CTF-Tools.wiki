@@ -52,6 +52,7 @@
  - [Udis86](http://udis86.sourceforge.net/)
  - [Retargetable](https://retdec.com/decompilation/)
  - [Hopper](http://www.hopperapp.com/)
+ - [Snowman](https://github.com/yegord/snowman)
 
 ### Emulator
  - [Unicorn](http://www.unicorn-engine.org/)
