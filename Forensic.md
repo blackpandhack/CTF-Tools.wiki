@@ -28,3 +28,6 @@
 
 8. **Outils d'analyse de fichier**
   - Lien : https://zeltser.com/automated-malware-analysis/
+
+9. **Redline**
+  - Lien : https://www.fireeye.fr/services/freeware/redline.html
