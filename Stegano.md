@@ -9,7 +9,7 @@
 1.  **Outil de lecture de fichier audio**
 1.1 **Audacity**
   - Logiciel gratuit pour analyser des trames audio
-  - http://www .audacity.fr
+  - http://www.audacity.fr
 1.2 **Sonic Visualizer**
   - Logiciel gratuit sous Linux, Windows et Mac OS X permettant de faire de l’analyse de trame, modifier les spectres…
   - http://www.sonicvisualiser.org
@@ -18,7 +18,7 @@
  - outil en ligne pour le décodage téléphone (tonalité, DBTF, words to numbers...)
  - http://dialabc.com/
 2. **Multimon**
-  - outil console pour décoder de l'audio (Morse, DTBF ...)
+  - Outil console pour décoder de l'audio (Morse, DTBF ...)
   - http://sourceforge.net/projects/multimon/
   - https://github.com/EliasOenal/multimon-ng
 3. Outil de forensic VoIP
