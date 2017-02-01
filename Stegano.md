@@ -16,19 +16,18 @@
   - Logiciel gratuit sous Linux, Windows et Mac OS X permettant de faire de l’analyse de trame, modifier les spectres…
   - http://www.sonicvisualiser.org
 
-2.  **Outil de décodage audio**
+2.  **Outil de décodage de fichier audio**
 
 2.1 **Dialabc** 
- - outil en ligne pour le décodage téléphone (tonalité, DBTF, words to numbers...)
+ - Outil en ligne pour le décodage téléphone (tonalité, DBTF, words to numbers...)
  - http://dialabc.com
 
-2. **Multimon**
-
+2.2 **Multimon**
   - Outil console pour décoder de l'audio (Morse, DTBF ...)
   - http://sourceforge.net/projects/multimon/
   - https://github.com/EliasOenal/multimon-ng
 
-3. Outil de forensic VoIP
+3. **Outil de forensic VoIP**
 
 3.1 **SIPDump**
   - permet à partir d'une capture de communication de récupérer les informations SIP et de cracker les mot de passe
