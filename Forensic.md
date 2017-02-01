@@ -23,6 +23,14 @@
 6. **Foremost**
   - Package disponible sous Kali. Permet d'extraire des données à partir d'un fichier. Utile pour les binds.
 
+
+5. **Photorec**
+  - PhotoRec est un programme de récupération de données conçu pour récupérer des images perdues provenant de carte mémoire d'appareil photo, d'où le nom de PhotoRec provenant de l'anglais Photo Recovery. Il peut aussi récupérer de nombreux fichiers perdus, tels que de la vidéo, des documents et des archives stockés sur un disque dur ou sur un CD-ROM. 
+  - http://www.cgsecurity.org/wiki/PhotoRec_Etape_par_Etape
+
+6. **Foremost**
+  - Package disponible sous Kali. Permet d'extraire des données à partir d'un fichier. Utile pour les binds.
+
 7. **Hybrid-Analys**
 - Lien : https://www.hybrid-analysis.com
 
