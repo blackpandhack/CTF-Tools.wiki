@@ -96,6 +96,9 @@
  - [UnPacker list](https://hackerlists.com/deobfuscation-tools/)
  - [PEID unpacker detector](https://www.aldeid.com/wiki/PEiD)
 
+## VB
+ - [VB decompiler](https://www.vb-decompiler.org/)
+
 ## VBA
  - [ViperMonkey](https://github.com/decalage2/ViperMonkey)
 
