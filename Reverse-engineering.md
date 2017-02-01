@@ -85,6 +85,7 @@
 
 ### Android
  - [ApkTools](https://ibotpeaches.github.io/Apktool/)
+ - [Android Decompiler](http://www.javadecompilers.com/apk)
 
 ### Firmware
  - [binwalk](http://binwalk.org/)
