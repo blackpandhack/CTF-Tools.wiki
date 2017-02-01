@@ -5,8 +5,8 @@
 2. **Foremost**
   - Package disponible sous Kali. Permet d'extraire des données à partir d'un fichier. Utile pour les binds.
 3. **StegPy**
-  -permet de travailler au niveau des flux RGB et autre sur une image.
-  -https://github.com/Baldanos/Stegpy/blob/master/README
+  - permet de travailler au niveau des flux RGB et autre sur une image.
+  - https://github.com/Baldanos/Stegpy/blob/master/README
 ### STEGANOGRAPHIE AUDIO
 1.  **Outil de lecture de fichier audio**
 
