@@ -24,7 +24,7 @@
   - Package disponible sous Kali. Permet d'extraire des données à partir d'un fichier. Utile pour les binds.
 
 7. **Hybrid-Analys**
-- https://www.hybrid-analysis.com
+- Lien : https://www.hybrid-analysis.com
 
-8. **Outils d'analyse de fichier (android, exe, dll...)**
-- https://zeltser.com/automated-malware-analysis/
+8. **Outils d'analyse de fichier**
+- Lien : https://zeltser.com/automated-malware-analysis/
