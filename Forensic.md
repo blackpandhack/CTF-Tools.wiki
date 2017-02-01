@@ -26,5 +26,5 @@
 7. **Hybrid-Analys**
 - https://www.hybrid-analysis.com
 
-8. **Outils d'analyse de fichier (android, exe, dll...)
+8. **Outils d'analyse de fichier (android, exe, dll...)**
 - https://zeltser.com/automated-malware-analysis/
