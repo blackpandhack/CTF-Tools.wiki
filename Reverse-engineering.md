@@ -94,6 +94,7 @@
  - [UPX](http://upx.sourceforge.net/)
  - [Docker UPX](https://github.com/lalyos/docker-upx)
  - [UnPacker list](https://hackerlists.com/deobfuscation-tools/)
+ - [PEID unpacker detector](https://www.aldeid.com/wiki/PEiD)
 
 ## VBA
  - [ViperMonkey](https://github.com/decalage2/ViperMonkey)
