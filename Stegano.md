@@ -6,9 +6,16 @@
   - Package disponible sous Kali. Permet d'extraire des données à partir d'un fichier. Utile pour les binds.
 
 ### STEGANOGRAPHIE AUDIO
-1. **Audacity**
+1. Outil de lecture de fichier audio
+1.1 **Audacity**
   - Logiciel gratuit pour analyser des trames audio
   - http://www .audacity.fr
-2. **Sonic Visualizer**
+1.2 **Sonic Visualizer**
   - Logiciel gratuit sous Linux, Windows et Mac OS X permettant de faire de l’analyse de trame, modifier les spectres…
   - http://www.sonicvisualiser.org
+2. **dialabc ** 
+ - outil pour le décodage téléphone (tonalité, DBTF, words to numbers...)
+ - http://dialabc.com/
+2. outil de décode **Multimon**
+  - outil console pour décoder les tonalités
+  - http://sourceforge.net/projects/multimon/
