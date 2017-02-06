@@ -5,8 +5,9 @@ Wiki regroupant tout ce qui peut aider pour les CTF (outils, liens, Writeup...)
 
 **Site d'outils de hacking**
 ==============================
-* [Kitploit](http://www.kitploit.com/)
-* [Awesome pentest](https://github.com/enaqx/awesome-pentest/)
+* [Kitploit](http://www.kitploit.com)
+* [Awesome pentest](https://github.com/enaqx/awesome-pentest)
+* [Bible du hack](http://www.fuzzysecurity.com/tutorials.html)
 
 **Categories**
 ==========
