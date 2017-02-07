@@ -66,6 +66,7 @@
 
 ### Pe
  - [NTcore](http://www.ntcore.com/exsuite.php)
+ - [API monitor](http://www.rohitab.com/apimonitor#Download)
 
 ### Csharp
   - [ilspy](http://ilspy.net/)
