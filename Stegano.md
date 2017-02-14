@@ -31,7 +31,7 @@
   - https://github.com/EliasOenal/multimon-ng
 
 2.3 **Stegspy**
-  -outil permettant de retrouver à partir de quel logiciel l'information a était cachée
+  -outil permettant de retrouver à partir de quel logiciel l'information a étécachée
   - http://www.spy-hunter.com/stegspydownload.htm 
 
 3. **Outil de forensic VoIP**
