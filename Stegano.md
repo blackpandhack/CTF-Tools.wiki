@@ -37,5 +37,5 @@
 3. **Outil de forensic VoIP**
 
 3.1 **SIPDump**
-  - permet à partir d'une capture de communication de récupérer les informations SIP et de cracker les mot de passe
+  - permet à partir d'une capture de communication de récupérer les informations SIP et de cracker les mots de passe
   -https://sipdump.codeplex.com/
