@@ -7,6 +7,7 @@
 3. **StegPy**
   - permet de travailler au niveau des flux RGB et autre sur une image.
   - https://github.com/Baldanos/Stegpy/blob/master/README
+
 ### STEGANOGRAPHIE AUDIO
 1.  **Outil de lecture de fichier audio**
 
