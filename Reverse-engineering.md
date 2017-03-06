@@ -54,6 +54,9 @@
  - [Hopper](http://www.hopperapp.com/)
  - [Snowman](https://github.com/yegord/snowman)
 
+### Hardware
+ - [Salea](https://www.saleae.com/)
+
 ### Emulator
  - [Unicorn](http://www.unicorn-engine.org/)
  - [Bochs](http://bochs.sourceforge.net/)
