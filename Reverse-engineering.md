@@ -25,6 +25,7 @@
  - $> objdump
  - $> strace
  - $> ltrace
+ - $> dtruss (ltrace for mac)
 
 ### Debugger / disassembler
  - [Radare2](http://radare.org/r/): [docs](https://radare.gitbooks.io/radare2book/content/)
@@ -110,5 +111,5 @@
 ## VBA
  - [ViperMonkey](https://github.com/decalage2/ViperMonkey)
 
-## Library
+## Library
  - [R2Pipe](https://github.com/radare/radare2/wiki/R2PipeAPI)
