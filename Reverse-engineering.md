@@ -72,6 +72,7 @@
  - [NTcore](http://www.ntcore.com/exsuite.php)
  - [API monitor](http://www.rohitab.com/apimonitor#Download)
  - [Paimei tracer](https://github.com/OpenRCE/paimei)
+ - [load pe on linux](https://github.com/taviso/loadlibrary)
 
 ### Csharp
   - [ilspy](http://ilspy.net/)
