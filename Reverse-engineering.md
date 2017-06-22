@@ -43,10 +43,13 @@
  - [Bindead](https://bitbucket.org/mihaila/bindead/wiki/Home)
  - [Angr](https://github.com/angr) & [Angr Management](https://github.com/angr/angr-management)
  - [Triton](http://triton.quarkslab.com/)
+ - [Manticore](https://github.com/trailofbits/manticore)
 
 ### Code Injection
  - [Frida](http://www.frida.re/)
  - [PINCE] (https://github.com/korcankaraokcu/PINCE)
+ - [InjectProc](https://github.com/secrary/InjectProc)
+ - [HookCase](https://github.com/steven-michaud/HookCase)
 
 ### Decompiler
  - [Ilspy](https://github.com/icsharpcode/ILSpy)
@@ -54,6 +57,7 @@
  - [Retargetable](https://retdec.com/decompilation/)
  - [Hopper](http://www.hopperapp.com/)
  - [Snowman](https://github.com/yegord/snowman)
+ - [botox](https://github.com/devttys0/botox)
 
 ### Hardware
  - [Salea](https://www.saleae.com/)
@@ -103,6 +107,16 @@
  - [UnPacker list](https://hackerlists.com/deobfuscation-tools/)
  - [PEID unpacker detector](https://www.aldeid.com/wiki/PEiD)
 
+## Code cave
+ - [cave_miner](https://github.com/Antonin-Deniau/cave_miner)
+ - [Cminer](https://github.com/EgeBalci/Cminer)
+
+
+## ROP
+ - [one_gadget](https://github.com/david942j/one_gadget)
+ - [ROPGadget](https://github.com/JonathanSalwan/ROPgadget)
+
+
 ## Delphi
  - [IDR](http://kpnc.org/idr32/en/)
 
@@ -114,3 +128,6 @@
 
 ## Library
  - [R2Pipe](https://github.com/radare/radare2/wiki/R2PipeAPI)
+
+## SDR
+ - [SigSploit](https://github.com/SigPloiter/SigPloit)
