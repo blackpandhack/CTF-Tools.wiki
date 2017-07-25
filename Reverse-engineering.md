@@ -37,6 +37,7 @@
  - [PwnDBG](https://github.com/pwndbg/pwndbg)
  - [PEDA](https://github.com/longld/peda)
  - [Binaryninja](https://binary.ninja/)
+ - [Pyrebox](https://github.com/Cisco-Talos/pyrebox)
 
 ### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
