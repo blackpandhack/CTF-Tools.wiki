@@ -38,6 +38,7 @@
  - [PEDA](https://github.com/longld/peda)
  - [Binaryninja](https://binary.ninja/)
  - [Pyrebox](https://github.com/Cisco-Talos/pyrebox)
+ - [botox](https://github.com/devttys0/botox)
 
 ### Symbolic Analysis
  - [Vivisect](http://visi.kenshoto.com/viki/Vivisect)
@@ -58,7 +59,6 @@
  - [Retargetable](https://retdec.com/decompilation/)
  - [Hopper](http://www.hopperapp.com/)
  - [Snowman](https://github.com/yegord/snowman)
- - [botox](https://github.com/devttys0/botox)
 
 ### Hardware
  - [Salea](https://www.saleae.com/)
