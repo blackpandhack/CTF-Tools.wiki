@@ -88,6 +88,7 @@
 
 ### Mac
  - [class-dump](http://stevenygard.com/projects/class-dump/)
+ - [Unsign](https://github.com/steakknife/unsign) 👌 
 
 ### JS
 - [JSdetox](http://www.relentless-coding.com/projects/jsdetox/)
