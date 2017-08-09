@@ -56,6 +56,7 @@
  - [PINCE](https://github.com/korcankaraokcu/PINCE)
  - [InjectProc](https://github.com/secrary/InjectProc)
  - [HookCase](https://github.com/steven-michaud/HookCase)
+ - [BlackBone](https://github.com/DarthTon/Blackbone)
 
 ### Decompiler
  - [Ilspy](https://github.com/icsharpcode/ILSpy)
