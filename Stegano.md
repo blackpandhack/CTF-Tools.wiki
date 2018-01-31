@@ -10,6 +10,7 @@
 
 4. **incoherency.co.uk**
   - Permet de révéler les images cachés dans bits de poids faible
+  - https://incoherency.co.uk/image-steganography/#unhide
 
 ### STEGANOGRAPHIE AUDIO
 1.  **Outil de lecture de fichier audio**
