@@ -8,6 +8,9 @@
   - permet de travailler au niveau des flux RGB et autre sur une image.
   - https://github.com/Baldanos/Stegpy/blob/master/README
 
+4. **incoherency.co.uk**
+  - Permet de révéler les images cachés dans bits de poids faible
+
 ### STEGANOGRAPHIE AUDIO
 1.  **Outil de lecture de fichier audio**
 
