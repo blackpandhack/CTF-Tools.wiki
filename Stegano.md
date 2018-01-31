@@ -9,7 +9,7 @@
   - https://github.com/Baldanos/Stegpy/blob/master/README
 
 4. **incoherency.co.uk**
-  - Permet de révéler les images cachés dans bits de poids faible
+  - Permet de révéler les images cachées dans bits de poids faible
   - https://incoherency.co.uk/image-steganography/#unhide
 
 ### STEGANOGRAPHIE AUDIO
